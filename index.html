@@ -1,0 +1,104 @@
+
+!DOCTYPE <html>
+    lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Iris Flower Prediction</title>
+    <style>
+        body {
+            background: #f5f7fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        .form-container {
+            background: #fff;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+            font-style: oblique;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            font-style: oblique;
+            color: #598;
+        }
+
+        input[type="number"]{
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+        
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #4CAF50;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            font-style: oblique;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background: #45a049;
+
+        }
+
+        .note {
+            text-align: center;
+            font-size: 13px;
+            font-style: oblique;
+            color: #559;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="form-container">
+        <h2>Iris Flower Classifier</h2>    
+        <form>
+            
+            <input type="number" id="sepal_length" name="sepal_length" required placeholder="sepal_length">
+            
+            
+            <input type="number" id="sepal_width" name="sepal_width" required placeholder="sepal_width">
+            
+            
+            <input type="number" id="petal_length" name="petal_length" required placeholder="petal_length">
+
+            
+            <input type="number" id="petal_width" name="petal_width" required placeholder="petal_width">
+            <button type="submit">Predict</button>
+            <div class="note">Enter All Values in Centimeters</div>
+
+        </form>
+
+    </div>    
+
+</body>
+
+</html>
+
+          
+     
